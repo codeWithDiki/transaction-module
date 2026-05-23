@@ -15,11 +15,10 @@ class TransactionLogsTable
     {
         return $table
             ->columns([
-                TextColumn::make('transaction.id')
+                TextColumn::make('transaction.trx_id')
                     ->searchable(),
-                TextColumn::make('user_id')
-                    ->numeric()
-                    ->sortable(),
+                TextColumn::make('user.name')
+                    ->searchable(),
                 TextColumn::make('from_status')
                     ->searchable(),
                 TextColumn::make('to_status')
