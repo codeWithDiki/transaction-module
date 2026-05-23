@@ -157,6 +157,7 @@ class TransactionModule {
             'from_status' => $current_status,
             'to_status' => $status,
             'note' => $note,
+            'user_id' => $user?->id,
         ]);
 
         $transaction->status = $status;
