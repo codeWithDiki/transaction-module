@@ -21,5 +21,10 @@ class TransactionLog extends Model
         return $this->belongsTo(config('transaction-module.transaction_class', Transaction::class));
     }
 
+    public function user() : BelongsTo
+    {
+        return $this->belongsTo(config('transaction-module.user_model', \App\Models\User::class));
+    }
+
 
 }
